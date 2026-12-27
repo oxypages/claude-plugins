@@ -43,7 +43,8 @@ content or change a site's address or password.
 It only sends the files you ask it to publish. It doesn't read other
 credentials from your machine, and it runs no hooks or local programs. Every
 publish goes through OxyPages moderation; a refusal is relayed, not retried.
-Published sites are public unless you password-protect them on a paid plan.
+Published sites are public unless you password-protect them, which works on
+every plan.
 
 - Privacy policy: https://oxypages.com/privacy-policy
 - Terms: https://oxypages.com/terms-of-service
