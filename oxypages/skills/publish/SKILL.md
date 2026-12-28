@@ -15,7 +15,7 @@ OxyPages hosts static sites on `*.myoxypages.com` with HTTPS, live in seconds. T
 - `list_deployments` - version history for a site.
 - `deploy_app` - a built app's output folder into a project with Single-Page App routing (listed on accounts with Web Apps turned on, which includes every account that has claimed an app).
 
-The server also has tools for project settings, custom domains, builds and Git-linked projects; each tool's description says what it does and whether it needs `confirm: true`.
+The server also has tools for project settings, custom domains, GitHub builds, environment variables, databases, file storage, functions and cron jobs; each tool's description says what it does and whether it needs `confirm: true`.
 
 If those tools are missing, no API key is configured: use the no-account paths below, and tell the user they can add a key from `/plugin` (OxyPages, API key) to publish into their account.
 

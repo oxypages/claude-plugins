@@ -23,7 +23,7 @@ can claim into a free account; add the key later from `/plugin`.
 
 | | |
 |---|---|
-| MCP tools (with an API key) | `list_sites`, `create_site`, `deploy_site`, `read_site_files`, `update_site_files`, `list_deployments`, `deploy_app`, plus tools for project settings, custom domains, builds and Git-linked projects |
+| MCP tools (with an API key) | `list_sites`, `create_site`, `deploy_site`, `read_site_files`, `update_site_files`, `list_deployments`, `deploy_app`, plus tools for project settings, custom domains, GitHub builds, environment variables, databases, file storage, functions and cron jobs ([all of them](https://oxypages.com/agents#tools)) |
 | MCP tools (no key) | `publish_page` and `deploy_app`, which publish a 30-minute link with a claim link |
 | `/oxypages:publish` | the skill: when to publish (only when you ask), which tool to use, the no-account fallbacks for an HTML page or a built React, Vue or Vite app, and what to tell you afterwards |
 
