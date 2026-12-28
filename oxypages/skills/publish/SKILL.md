@@ -1,6 +1,6 @@
 ---
 name: publish
-description: Publish a static website (HTML, CSS, JS, images or a ZIP) or a built framework app (React, Vue, Svelte, Vite, Astro, Next.js static export) to OxyPages and give the user a live HTTPS link, or edit a website already on OxyPages. Use when the user asks to host, publish, deploy, put online, get a link for a page, site or app, or change their OxyPages site. Uses the bundled OxyPages MCP tools when an API key is configured, or a no-account 30-minute link otherwise.
+description: Publish a static website (HTML, CSS, JS, images or a ZIP) a built framework app (React, Vue, Svelte, Vite, Astro, Next.js static export), or an app that needs a server (Next.js, TanStack Start, newer Lovable projects) to OxyPages and give the user a live HTTPS link, or edit a website already on OxyPages. Use when the user asks to host, publish, deploy, put online, get a link for a page, site or app, or change their OxyPages site. Uses the bundled OxyPages MCP tools when an API key is configured, or a no-account 30-minute link otherwise.
 ---
 
 # Publish to OxyPages
@@ -41,6 +41,7 @@ Pick the path by what the user has:
 
 - An HTML page or a few hand-written static files: `POST /drops` (below).
 - A framework project (a `package.json` with a build script: React, Vue, Svelte, Vite, Astro, a Next.js static export): `POST /drops/app` (the next section). Never send that project to `/drops`.
+- An app that needs a server (Next.js without `output: "export"`, TanStack Start): it can't be a 30-minute link. See "An app that needs a server".
 
 ### An HTML page or a small static site
 
@@ -90,6 +91,19 @@ The reply has `url`, `claim_url`, `expires_at`, `files`, `bytes` and, when relev
 > Your app is live at {url} for the next 30 minutes. To keep it, open this claim link and sign in or create a free OxyPages account: {claim_url}.
 
 Always give the claim link. Claiming turns the app into a project in their account; after that, with an API key configured, `deploy_app` with `project` deploys new versions of it.
+
+## An app that needs a server (Next.js, TanStack Start)
+
+A Next.js project without `output: "export"`, or a project with `@tanstack/react-start` in its `package.json` (newer Lovable projects), has no finished folder of pages to upload. OxyPages builds and runs it from its source. That needs a free account: there is no 30-minute link for such an app.
+
+1. Ask the user to run `npx oxypages login` once. It opens the browser, and they sign in there.
+2. In the project's folder, run `npx oxypages`.
+
+It uploads the source without the files `.gitignore` hides, builds it on OxyPages and prints the live URL. Add `--project <subdomain>` to deploy into a project that already exists. If the project is connected to its GitHub repository, push to its branch instead.
+
+When the command names variables that are set only on this computer, ask the user which ones the app needs and let them add each one with `npx oxypages env add NAME`. Never print their values.
+
+The server part of other frameworks (Nuxt, SvelteKit, Remix, Astro in server mode) doesn't run on OxyPages. If such an app can be built as static files, build it and send that folder.
 
 ## What the user gets back
 
