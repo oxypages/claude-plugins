@@ -1,6 +1,6 @@
 ---
 name: publish
-description: Publish a static website (HTML, CSS, JS, images or a ZIP) a built framework app (React, Vue, Svelte, Vite, Astro, Next.js static export), or an app that needs a server (Next.js, TanStack Start, newer Lovable projects) to OxyPages and give the user a live HTTPS link, or edit a website already on OxyPages. Use when the user asks to host, publish, deploy, put online, get a link for a page, site or app, or change their OxyPages site. Uses the bundled OxyPages MCP tools when an API key is configured, or a no-account 30-minute link otherwise.
+description: Publish a static website (HTML, CSS, JS, images or a ZIP), a built framework app (React, Vue, Svelte, Vite, Astro, Next.js static export), or an app that needs a server (Next.js, TanStack Start, newer Lovable projects) to OxyPages and give the user a live HTTPS link, or edit a website already on OxyPages. Use when the user asks to host, publish, deploy, put online, get a link for a page, site or app, or change their OxyPages site. Uses the bundled OxyPages MCP tools when an API key is configured, or a no-account 30-minute link otherwise.
 ---
 
 # Publish to OxyPages
